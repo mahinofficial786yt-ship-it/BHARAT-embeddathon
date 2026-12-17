@@ -1,0 +1,12 @@
+﻿.env
+__pycache__/
+*.py[cod]
+data/*.db
+.venv/
+**/.venv/
+*.db
+BHARAT-WEBAPK.zip
+/bharat-web/
+/Bharat-Preview.html
+/.vscode/
+/.github/modernize/

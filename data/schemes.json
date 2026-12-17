@@ -1,0 +1,2447 @@
+{
+    "records": [
+        {
+            "id": "one-nation-one-subscription",
+            "title": "One Nation, One Subscription (ONOS)",
+            "department": "Department of Higher Education, Ministry of Education",
+            "category": "education",
+            "scope": "central",
+            "state": null,
+            "description": "Central Sector Scheme approved by the Union Cabinet (Rs 6,000 crore for 2025-2027) giving universal access to international scholarly research articles and journals, coordinated by INFLIBNET under UGC.",
+            "benefits": [
+                "Coverage of 30 major international publishers and nearly 13,000 e-journals",
+                "Access for 6,300 government HEIs and R\u0026D institutions benefitting about 1.8 crore students, faculty and researchers",
+                "Promotes research in tier-2 and tier-3 cities",
+                "Aligned with NEP 2020 and supported by ANRF"
+            ],
+            "eligibility": [
+                "Government higher education institutions and central government R\u0026D institutions"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=One%20Nation%2C%20One%20Subscription%20(ONOS)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-01"
+        },
+        {
+            "id": "amrit-pharmacy",
+            "title": "AMRIT (Affordable Medicines and Reliable Implants for Treatment) Pharmacy",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health",
+            "scope": "central",
+            "state": null,
+            "description": "Initiative launched in 2015 providing life-saving medicines, implants and consumables at 50-90% discounted rates, implemented nationwide by HLL Lifecare Limited (a CPSE).",
+            "benefits": [
+                "50-90% discount on essential medicines, oncology drugs, cardiac implants and surgical consumables",
+                "Over 255 outlets, expanding to 500 (every medical college and district hospital)",
+                "AMRIT ITes Eco-Green Version 2.0 digital upgrade",
+                "Mobile Pharmacy Van for rural outreach and 24x7 National Contact Centre",
+                "Integration of Ayurvedic medicines in a multi-disciplinary institute"
+            ],
+            "eligibility": [
+                "Open to all, aimed especially at low-income and high-burden patients"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=AMRIT%20(Affordable%20Medicines%20and%20Reliable%20Implants%20for%20Treatment)%20Pharmacy",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-02"
+        },
+        {
+            "id": "pm-abhim",
+            "title": "PM-Ayushman Bharat Health Infrastructure Mission (PM-ABHIM)",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health",
+            "scope": "central",
+            "state": null,
+            "description": "Pan-India health infrastructure programme launched on 25 October 2021 to build a resilient public health system with pandemic preparedness and IT-enabled disease surveillance.",
+            "benefits": [
+                "Outlay of Rs 64,180 crore for 2021-26 (Centrally Sponsored and Central Sector components)",
+                "Real-time National Disease Surveillance Platform linking local, state and central labs",
+                "Strengthened rural and urban health centres and infectious disease research",
+                "Contributes to Universal Health Coverage and SDG-3"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM-Ayushman%20Bharat%20Health%20Infrastructure%20Mission%20(PM-ABHIM)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-03"
+        },
+        {
+            "id": "pm-national-dialysis-programme",
+            "title": "PM National Dialysis Programme",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health",
+            "scope": "central",
+            "state": null,
+            "description": "Programme under the National Health Mission, initiated April 2016 (Union Budget 2016-17), providing free dialysis to economically vulnerable patients with end-stage renal disease via PPP and hybrid models.",
+            "benefits": [
+                "Haemodialysis and peritoneal dialysis services",
+                "Functional in 751 districts across 36 States/UTs; 1,704 centres as of June 2025",
+                "PMNDP IT Portal (May 2022) enabling One Nation-One Dialysis portability",
+                "ABHA number integration for patient data linkage"
+            ],
+            "eligibility": [
+                "Primarily Below Poverty Line patients; infrastructure benefits all ESRD patients"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM%20National%20Dialysis%20Programme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-04"
+        },
+        {
+            "id": "pmsma",
+            "title": "Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA) and e-PMSMA",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health",
+            "scope": "central",
+            "state": null,
+            "description": "Maternal health programme launched June 2016 providing free specialist antenatal care to pregnant women on the 9th of every month; e-PMSMA (January 2022) tracks high-risk pregnancies up to 45 days after delivery.",
+            "benefits": [
+                "Free antenatal check-up by OB-GYNs, radiologists and physicians at government facilities",
+                "Investigations (e.g. ultrasound), IFA/calcium supplements and counselling in one visit",
+                "Green and red stickers on MCP cards to tag risk",
+                "e-PMSMA: automated SMS alerts to women and ASHAs; incentives for three additional ANC visits; up to four ANC sessions per month in underserved areas"
+            ],
+            "eligibility": [
+                "Pregnant women, with focus on 2nd or 3rd trimester and high-risk pregnancies"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Pradhan%20Mantri%20Surakshit%20Matritva%20Abhiyan%20(PMSMA)%20and%20e-PMSMA",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-05"
+        },
+        {
+            "id": "niveshak-shivir",
+            "title": "Niveshak Shivir Initiative",
+            "department": "Ministry of Corporate Affairs",
+            "category": "finance and investor protection",
+            "scope": "central",
+            "state": null,
+            "description": "Nationwide investor assistance and outreach programme by the Investor Education and Protection Fund Authority (IEPFA), with SEBI, to help investors reclaim unclaimed dividends and shares.",
+            "benefits": [
+                "On-ground investor helpdesks with company representatives and RTAs",
+                "Digital search tool to track share status and file claims (Form IEPF-5)",
+                "Guidance for demat and physical shareholders to recover unclaimed assets"
+            ],
+            "eligibility": [
+                "Investors with unclaimed dividends, matured deposits or shares"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Niveshak%20Shivir%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-06"
+        },
+        {
+            "id": "acc-pli-scheme",
+            "title": "Advanced Chemistry Cell (ACC) - Production Linked Incentive (PLI) Scheme",
+            "department": "Ministry of Heavy Industries",
+            "category": "industry and manufacturing",
+            "scope": "central",
+            "state": null,
+            "description": "Central sector scheme announced October 2021 to promote domestic manufacturing of advanced battery cells for EVs and grid storage, targeting 50 GWh capacity.",
+            "benefits": [
+                "Outlay of Rs 18,100 crore",
+                "Incentive linked to cells sold, capped at about Rs 2,000/kWh",
+                "Domestic value addition mandate: 25% in 2 years, 60% in 5 years",
+                "Beneficiaries selected by competitive bidding: Ola Electric, Reliance New Energy, Rajesh Exports (Hyundai Global exited)"
+            ],
+            "eligibility": [
+                "Manufacturers with minimum investment of Rs 1,100 crore; excludes conventional lead-acid batteries"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Advanced%20Chemistry%20Cell%20(ACC)%20-%20Production%20Linked%20Incentive%20(PLI)%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-07"
+        },
+        {
+            "id": "pm-e-drive",
+            "title": "PM E-DRIVE Subsidy Scheme",
+            "department": "Ministry of Heavy Industries",
+            "category": "transport and mobility",
+            "scope": "central",
+            "state": null,
+            "description": "National EV incentive programme launched 1 October 2024 (replacing EMPS-2024), running to 31 March 2028 or until funds are exhausted, with focus on electric buses and heavy EVs.",
+            "benefits": [
+                "2-wheelers: Rs 5,000/kWh in FY25 (max Rs 10,000/vehicle), halved in FY26",
+                "E-rickshaws and e-autos: Rs 5,000/kWh in FY25 (max Rs 25,000-50,000), halved in FY26",
+                "Electric trucks (3.5-55 tonnes): Rs 5,000/kWh or 10% of ex-factory price",
+                "E-buses in 9 cities with over 40 lakh population; Rs 500 crore for electric ambulances",
+                "Charging infrastructure: 22,100 four-wheeler, 1,800 bus and 48,400 two/three-wheeler chargers (Rs 2,000 crore)"
+            ],
+            "eligibility": [
+                "Electric 2-wheelers, 3-wheelers, trucks, ambulances and buses; charging infrastructure in urban areas and highways"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM%20E-DRIVE%20Subsidy%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-08"
+        },
+        {
+            "id": "talash-initiative",
+            "title": "TALASH Initiative",
+            "department": "Ministry of Tribal Affairs",
+            "category": "education",
+            "scope": "central",
+            "state": null,
+            "description": "Tribal Aptitude, Life Skills, and Self-Esteem Hub: first national-level digital platform for holistic development of tribal students, launched by NESTS with UNICEF India.",
+            "benefits": [
+                "Psychometric testing based on NCERT\u0027s Tamanna model with personalised Career Cards",
+                "Career counselling modules",
+                "Life skills and self-esteem training",
+                "Teacher training portal (189 teachers from 75 EMRSs trained)",
+                "Rollout to 1.38 lakh+ students across 28 States and 8 UTs by end of 2025"
+            ],
+            "eligibility": [
+                "Tribal students, including those in Eklavya Model Residential Schools"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=TALASH%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-09"
+        },
+        {
+            "id": "village-defence-guards",
+            "title": "Village Defence Guards (VDGs)",
+            "department": "Ministry of Home Affairs",
+            "category": "internal security",
+            "scope": "state",
+            "state": "Jammu and Kashmir",
+            "description": "Armed civilian defence groups constituted in vulnerable areas of Jammu \u0026 Kashmir (approved March 2022) to assist security forces; replaced the earlier Village Defence Committees (1995).",
+            "benefits": [
+                "Trained by CRPF/Army and equipped with Self-Loading Rifles",
+                "Group heads receive Rs 4,500/month; members Rs 4,000/month",
+                "Day-night patrols, protection of villages and religious places, assistance in search and cordon operations"
+            ],
+            "eligibility": [
+                "Mainly ex-servicemen and trained civilians identified at panchayat level; group strength up to 15"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Village%20Defence%20Guards%20(VDGs)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-10"
+        },
+        {
+            "id": "employees-enrolment-scheme-2025",
+            "title": "Employee\u0027s Enrolment Scheme 2025",
+            "department": "Ministry of Labour and Employment (EPFO)",
+            "category": "labour and employment",
+            "scope": "central",
+            "state": null,
+            "description": "One-time compliance window under EPFO (1 November 2025 to 30 April 2026) allowing employers to enrol eligible employees not covered under EPF between 1 July 2017 and 31 October 2025.",
+            "benefits": [
+                "Waiver of employee contribution if not deducted earlier",
+                "Only employer share and a nominal Rs 100 penalty payable",
+                "Applies even to establishments under inquiry (Section 7A or Para 26B)",
+                "No suo motu action for past omissions after voluntary compliance"
+            ],
+            "eligibility": [
+                "Employers with eligible employees employed July 2017-October 2025 who were left out of EPF coverage"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Employee\u0027s%20Enrolment%20Scheme%202025",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-11"
+        },
+        {
+            "id": "spree-2025",
+            "title": "Scheme for Promotion of Registration of Employers and Employees (SPREE) 2025",
+            "department": "Ministry of Labour and Employment (ESIC)",
+            "category": "labour and employment",
+            "scope": "central",
+            "state": null,
+            "description": "ESIC scheme to bring unregistered employers and employees, especially contractual and temporary workers, under the ESI social security net.",
+            "benefits": [
+                "Digital registration via ESIC portal, Shram Suvidha portal and MCA portal",
+                "No retrospective penalty, inspection or legal demand for the pre-registration period",
+                "Registration valid from the date declared by the employer",
+                "One-time amnesty for past non-compliance"
+            ],
+            "eligibility": [
+                "Unregistered employers and employees, including informal, temporary and contractual workers"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Scheme%20for%20Promotion%20of%20Registration%20of%20Employers%20and%20Employees%20(SPREE)%202025",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-12"
+        },
+        {
+            "id": "pm-svanidhi",
+            "title": "PM Street Vendor\u0027s Atma Nirbhar Nidhi (PM SVANidhi)",
+            "department": "Ministry of Housing and Urban Affairs",
+            "category": "livelihood and credit",
+            "scope": "central",
+            "state": null,
+            "description": "Micro-credit scheme launched 1 June 2020 for urban street vendors; restructured in 2025 with lending period extended to 31 March 2030.",
+            "benefits": [
+                "Collateral-free working capital loans: 1st tranche Rs 15,000 (earlier Rs 10,000), 2nd Rs 25,000 (earlier Rs 20,000), 3rd Rs 50,000",
+                "7% interest subsidy on timely repayment",
+                "Cashback up to Rs 1,600 annually on digital transactions (original: up to Rs 100/month)",
+                "UPI-linked RuPay Credit Card for vendors repaying the second tranche",
+                "Targets 1.15 crore vendors including 50 lakh new entrants"
+            ],
+            "eligibility": [
+                "Street vendors in statutory towns; now extended to census towns and peri-urban areas"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM%20Street%20Vendor\u0027s%20Atma%20Nirbhar%20Nidhi%20(PM%20SVANidhi)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-13"
+        },
+        {
+            "id": "ecms",
+            "title": "Electronics Components Manufacturing Scheme (ECMS)",
+            "department": "Ministry of Electronics and Information Technology",
+            "category": "industry and manufacturing",
+            "scope": "central",
+            "state": null,
+            "description": "Flagship incentive scheme approved by the Union Cabinet in 2024 (outlay Rs 22,919 crore) to promote domestic manufacturing of electronic components, sub-assemblies and capital equipment.",
+            "benefits": [
+                "Turnover-linked, capex-based and hybrid incentives",
+                "Tenure: turnover-linked 6 years (incl. 1-year gestation); capex incentive 5 years",
+                "Target segments: PCBs, camera modules, copper-clad laminates, polypropylene films, capital equipment",
+                "Targets: 100% domestic demand for copper-clad laminates, 20% for PCBs, 15% for camera modules"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Electronics%20Components%20Manufacturing%20Scheme%20(ECMS)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-14"
+        },
+        {
+            "id": "chips-to-startup-c2s",
+            "title": "Chips to Start-up (C2S) Programme",
+            "department": "Ministry of Electronics and Information Technology",
+            "category": "skill development and technology",
+            "scope": "central",
+            "state": null,
+            "description": "National capacity-building programme launched in 2022 to develop industry-ready chip design talent and strengthen India\u0027s semiconductor design ecosystem (outlay Rs 250 crore over 5 years).",
+            "benefits": [
+                "Targets: 200 PhDs, 7,000 M.Tech (VLSI), 8,800 M.Tech (related streams) and 69,000 B.Tech students",
+                "Shared EDA tools, HPC, FPGA boards and SMART labs",
+                "Shared wafer runs via SCL Mohali; National ChipIN Centre at C-DAC Bengaluru",
+                "Start-up incubation, patents, IP cores, ASICs and SoCs",
+                "Reported outcomes include 85,000 specialised manpower and incubation of 25 start-ups"
+            ],
+            "eligibility": [
+                "Students, researchers and start-ups in chip design"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Chips%20to%20Start-up%20(C2S)%20Programme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-15"
+        },
+        {
+            "id": "igicbs",
+            "title": "Internet Governance Internship \u0026 Capacity Building Scheme (IGICBS)",
+            "department": "Ministry of Electronics and Information Technology (NIXI)",
+            "category": "skill development and technology",
+            "scope": "central",
+            "state": null,
+            "description": "National internship and capacity-building programme launched in 2025 to train youth in internet governance; NIXI is the nodal implementing body.",
+            "benefits": [
+                "6-month and 3-month structured internships",
+                "Mentorship by experts from government, academia and global IG bodies",
+                "Mandatory awareness programmes in colleges and communities",
+                "Global exposure; NIXI Internet Influencer pathway for high performers"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Internet%20Governance%20Internship%20%26%20Capacity%20Building%20Scheme%20(IGICBS)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-16"
+        },
+        {
+            "id": "yuva-ai-for-all",
+            "title": "YUVA AI for ALL Initiative",
+            "department": "Ministry of Electronics and Information Technology (IndiaAI Mission)",
+            "category": "skill development and technology",
+            "scope": "central",
+            "state": null,
+            "description": "Free 4.5-hour self-paced online AI course tailored to the Indian context, aiming to reach 1 crore Indians.",
+            "benefits": [
+                "Completely free with a government-certified certificate",
+                "Six modules on AI basics, applications, safety, ethics and opportunities",
+                "Available on FutureSkills Prime, iGOT Karmayogi and other portals"
+            ],
+            "eligibility": [
+                "Open to students, professionals and general learners"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=YUVA%20AI%20for%20ALL%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-17"
+        },
+        {
+            "id": "india-semiconductor-mission",
+            "title": "India Semiconductor Mission (ISM)",
+            "department": "Ministry of Electronics and Information Technology",
+            "category": "industry and manufacturing",
+            "scope": "central",
+            "state": null,
+            "description": "Initiative launched in 2021 to build a semiconductor and display manufacturing ecosystem in India.",
+            "benefits": [
+                "Financial support for fabs, compound semiconductors, ATMP/OSAT units and display fabs",
+                "Design ecosystem support for startups, MSMEs and academia",
+                "Training of over 60,000 skilled professionals"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=India%20Semiconductor%20Mission%20(ISM)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-18"
+        },
+        {
+            "id": "sitaa",
+            "title": "Scheme for Innovation and Technology Association with Aadhaar (SITAA)",
+            "department": "Unique Identification Authority of India (UIDAI)",
+            "category": "digital governance",
+            "scope": "central",
+            "state": null,
+            "description": "Innovation collaboration programme bringing together startups, academia and industry to secure Aadhaar authentication against deepfakes and presentation attacks.",
+            "benefits": [
+                "Three innovation challenges: Face Liveness Detection, Presentation Attack Detection, Contactless Fingerprint Authentication",
+                "Linkage with MeitY Startup Hub and NASSCOM for mentorship, funding and outreach",
+                "Supports indigenous, privacy-compliant authentication systems"
+            ],
+            "eligibility": [
+                "Startups, research institutes and industry partners"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Scheme%20for%20Innovation%20and%20Technology%20Association%20with%20Aadhaar%20(SITAA)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-19"
+        },
+        {
+            "id": "sight-scheme",
+            "title": "Strategic Interventions for Green Hydrogen Transition (SIGHT) Scheme",
+            "department": "Ministry of New and Renewable Energy",
+            "category": "energy and environment",
+            "scope": "central",
+            "state": null,
+            "description": "Financial component of the National Green Hydrogen Mission, implemented by MNRE with MoPNG; first SECI auction achieved a record-low Rs 55.75/kg for green ammonia.",
+            "benefits": [
+                "Outlay Rs 17,490 crore of the Rs 19,744 crore mission budget",
+                "Mode 1: incentive to lowest bidder; Mode 2A: green ammonia aggregated demand; Mode 2B: green hydrogen aggregated demand",
+                "Mode 2B incentive: Rs 50/kg (Year 1), Rs 40/kg (Year 2), Rs 30/kg (Year 3)",
+                "Competitive reverse auctions by SECI and Oil PSUs"
+            ],
+            "eligibility": [
+                "Only hydrogen meeting notified Green Hydrogen standards is eligible"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Strategic%20Interventions%20for%20Green%20Hydrogen%20Transition%20(SIGHT)%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-20"
+        },
+        {
+            "id": "apna-ghar-initiative",
+            "title": "Apna Ghar Initiative",
+            "department": "Ministry of Petroleum and Natural Gas",
+            "category": "transport and welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Resting infrastructure for truck drivers at fuel retail outlets on national and state highways, run by public sector OMCs (2025).",
+            "benefits": [
+                "368 rest houses with 4,611 beds",
+                "Dormitories (10-30 beds), toilets and bathing areas, self-cooking zones, dhabas, purified drinking water",
+                "Apna Ghar mobile app for booking and feedback"
+            ],
+            "eligibility": [
+                "Truck drivers"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Apna%20Ghar%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-21"
+        },
+        {
+            "id": "pmuy",
+            "title": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+            "department": "Ministry of Petroleum and Natural Gas",
+            "category": "energy and welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Scheme launched May 2016 at Ballia (Uttar Pradesh) giving deposit-free LPG connections to women from economically weaker households.",
+            "benefits": [
+                "Deposit-free LPG connection and financial support for a stove",
+                "Subsidy of Rs 300 per 14.2 kg cylinder for up to nine refills annually, via DBT",
+                "PMUY 1.0 achieved 8 crore connections; PMUY 2.0 added 1.6 crore for migrant households; latest expansion of 75 lakh takes target to 10.35 crore"
+            ],
+            "eligibility": [
+                "Adult women from BPL households identified through SECC 2011",
+                "Special provision for migrant families without address proof under PMUY 2.0"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Pradhan%20Mantri%20Ujjwala%20Yojana%20(PMUY)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-22"
+        },
+        {
+            "id": "market-access-support-intervention",
+            "title": "Market Access Support (MAS) Intervention",
+            "department": "Department of Commerce, Ministry of Commerce and Industry",
+            "category": "trade and exports",
+            "scope": "central",
+            "state": null,
+            "description": "Programme under the NIRYAT DISHA sub-scheme of the Export Promotion Mission giving financial and institutional support to exporters for international market access.",
+            "benefits": [
+                "Support for buyer-seller meets, trade fairs, exhibitions and delegations",
+                "3-5 year rolling calendar of approved events",
+                "Minimum 35% MSME participation in supported events",
+                "Partial airfare support for exporters with turnover up to Rs 75 lakh",
+                "End-to-end online processes via trade.gov.in"
+            ],
+            "eligibility": [
+                "Indian exporters, with priority to MSMEs and first-time exporters"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Market%20Access%20Support%20(MAS)%20Intervention",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-23"
+        },
+        {
+            "id": "startup-india",
+            "title": "Startup India",
+            "department": "Department for Promotion of Industry and Internal Trade (DPIIT)",
+            "category": "entrepreneurship",
+            "scope": "central",
+            "state": null,
+            "description": "Flagship initiative launched 16 January 2016 (National StartUp Day; 10 years completed in 2026) to build an inclusive innovation and entrepreneurship ecosystem.",
+            "benefits": [
+                "19-point Action Plan for ease of doing business",
+                "Incubation and infrastructure support; simpler IPR filings",
+                "Fund of Funds for Startups: Rs 10,000 crore corpus managed by SIDBI",
+                "StartUp India Portal and mentorship via MAARG"
+            ],
+            "eligibility": [
+                "DPIIT-recognised startups"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Startup%20India",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-24"
+        },
+        {
+            "id": "export-promotion-mission",
+            "title": "Export Promotion Mission (EPM)",
+            "department": "Ministry of Commerce and Industry (DGFT)",
+            "category": "trade and exports",
+            "scope": "central",
+            "state": null,
+            "description": "Mission-mode framework announced in Union Budget 2025-26 (FY2025-26 to FY2030-31) merging multiple export-support schemes under DGFT.",
+            "benefits": [
+                "Niryat Protsahan: interest subvention, export factoring, collateral support, e-commerce exporter credit cards",
+                "Niryat Disha: certification, branding, trade fairs, logistics and cluster capacity building",
+                "Rs 20,000 crore Credit Guarantee Scheme for Exporters via NCGTC with 100% government-backed collateral-free credit",
+                "Priority to textiles, leather, gems and jewellery, engineering goods, marine products"
+            ],
+            "eligibility": [
+                "Exporters, especially MSMEs, first-time exporters and labour-intensive sectors"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Export%20Promotion%20Mission%20(EPM)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-25"
+        },
+        {
+            "id": "pli-white-goods",
+            "title": "PLI Scheme for White Goods (Air Conditioners and LED Lights)",
+            "department": "Ministry of Commerce and Industry (DPIIT)",
+            "category": "industry and manufacturing",
+            "scope": "central",
+            "state": null,
+            "description": "Central sector scheme launched FY2021-22 (till FY2028-29) giving performance-linked incentives for manufacturing key components of ACs and LED lights; monitored by an Empowered Group of Secretaries.",
+            "benefits": [
+                "4%-6% incentive on incremental domestic sales",
+                "5 years incentive plus 1-year gestation; base year FY2019-20",
+                "Incentives capped at Cabinet-approved outlay"
+            ],
+            "eligibility": [
+                "Greenfield or brownfield manufacturers meeting both investment and sales thresholds"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PLI%20Scheme%20for%20White%20Goods%20(Air%20Conditioners%20and%20LED%20Lights)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-26"
+        },
+        {
+            "id": "bharati-initiative",
+            "title": "BHARATI Initiative",
+            "department": "APEDA, Ministry of Commerce and Industry",
+            "category": "agriculture and exports",
+            "scope": "central",
+            "state": null,
+            "description": "Bharat\u0027s Hub for Agritech, Resilience, Advancement and Incubation for Export Enablement: startup-support and export-acceleration platform for agri-food and agri-tech.",
+            "benefits": [
+                "Empowers 100 startups; target of 50 billion dollars agri exports by 2030",
+                "3-month acceleration programme on product development, export readiness and compliance",
+                "Focus on GI products, organic foods, superfoods, livestock and AYUSH products",
+                "AI quality checks, blockchain traceability and IoT cold chains"
+            ],
+            "eligibility": [
+                "Agri-food and agri-tech startups selected via APEDA website (from September 2025)"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=BHARATI%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-27"
+        },
+        {
+            "id": "credit-guarantee-scheme-for-startups",
+            "title": "Credit Guarantee Scheme for Startups (CGSS)",
+            "department": "DPIIT, Ministry of Commerce and Industry",
+            "category": "entrepreneurship",
+            "scope": "central",
+            "state": null,
+            "description": "Credit guarantee scheme established October 2022 (operationalised by NCGTC) providing collateral-free funding support to DPIIT-recognised startups.",
+            "benefits": [
+                "Guarantee limit raised from Rs 10 crore to Rs 20 crore per borrower",
+                "Cover: 85% of default for loans up to Rs 10 crore; 75% above Rs 10 crore",
+                "Annual Guarantee Fee reduced to 1% for 27 Champion Sectors (earlier 2%)",
+                "Umbrella guarantee for pooled investments up to 5% or Rs 20 crore"
+            ],
+            "eligibility": [
+                "DPIIT-recognised startups that are not NPA and not in default",
+                "Lenders: scheduled commercial banks, NBFCs rated BBB and above with Rs 100+ crore net worth, SEBI-registered AIFs"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Credit%20Guarantee%20Scheme%20for%20Startups%20(CGSS)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-28"
+        },
+        {
+            "id": "atal-pension-yojana",
+            "title": "Atal Pension Yojana (APY)",
+            "department": "Ministry of Finance (PFRDA)",
+            "category": "pension and social security",
+            "scope": "central",
+            "state": null,
+            "description": "Guaranteed pension scheme for unorganised sector workers launched 9 May 2015 under the National Pension System.",
+            "benefits": [
+                "Pension of Rs 1,000 to Rs 5,000 per month after age 60, based on contribution",
+                "Monthly, quarterly or half-yearly contributions",
+                "Spouse can continue contributions till age 60 of the original subscriber on premature death"
+            ],
+            "eligibility": [
+                "Aged 18-40 and not paying income tax"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Atal%20Pension%20Yojana%20(APY)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-29"
+        },
+        {
+            "id": "adeetie-scheme",
+            "title": "Assistance in Deploying Energy Efficient Technologies in Industries \u0026 Establishments (ADEETIE)",
+            "department": "Ministry of Power (Bureau of Energy Efficiency)",
+            "category": "energy efficiency",
+            "scope": "central",
+            "state": null,
+            "description": "Scheme with Rs 1,000 crore budget (FY2025-26 to FY2027-28): Rs 875 crore interest subvention, Rs 50 crore audits, Rs 75 crore handholding.",
+            "benefits": [
+                "Interest subvention: 5% for Micro and Small Enterprises, 3% for Medium Enterprises",
+                "Investment-grade energy audits, DPR preparation and post-installation verification",
+                "Cluster rollout: 60 clusters in Phase I, 100 more in Phase II",
+                "Expected to catalyse Rs 9,000 crore investment including Rs 6,750 crore MSME loans"
+            ],
+            "eligibility": [
+                "Registered MSMEs in identified clusters; active participation in audits and DPR approval; preference to early adopters and energy-intensive industries"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Assistance%20in%20Deploying%20Energy%20Efficient%20Technologies%20in%20Industries%20%26%20Establishments%20(ADEETIE)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-30"
+        },
+        {
+            "id": "khelo-india-asmita",
+            "title": "Khelo India ASMITA",
+            "department": "Ministry of Youth Affairs and Sports",
+            "category": "sports",
+            "scope": "central",
+            "state": null,
+            "description": "Affirmative-action initiative under Khelo India to increase women\u0027s participation in sports; launched 2025-26 with the inaugural football league in Jalgaon, Maharashtra, supported by SAI, AIFF and WIFA.",
+            "benefits": [
+                "Dedicated competitive leagues for girls with scouting opportunities",
+                "Special focus on tribal, rural and minority backgrounds",
+                "Aligned with Khelo Bharat Niti"
+            ],
+            "eligibility": [
+                "Girls aged 13 and under, including first-time players"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Khelo%20India%20ASMITA",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-01-31"
+        },
+        {
+            "id": "khelo-india-youth-games",
+            "title": "Khelo India Youth Games (KIYG)",
+            "department": "Ministry of Youth Affairs and Sports",
+            "category": "sports",
+            "scope": "central",
+            "state": null,
+            "description": "Annual national multi-sport event launched in 2018 to identify and nurture grassroots talent; previous six editions held in Delhi, Pune, Guwahati, Panchkula, Bhopal and Chennai.",
+            "benefits": [
+                "27 medal disciplines, with Sepaktakraw included for the first time",
+                "Esports as demonstration event",
+                "Winners receive scholarships under the Khelo India Scheme"
+            ],
+            "eligibility": [
+                "Youth athletes under 17 and under 21"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Khelo%20India%20Youth%20Games%20(KIYG)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-01"
+        },
+        {
+            "id": "seva-se-seekhen-campaign",
+            "title": "Seva Se Seekhen Campaign",
+            "department": "Ministry of Youth Affairs and Sports with Department of Pharmaceuticals",
+            "category": "youth engagement",
+            "scope": "central",
+            "state": null,
+            "description": "Youth engagement campaign introduced in 2025 placing volunteers in Jan Aushadhi Kendras for hands-on learning.",
+            "benefits": [
+                "15-day structured internship",
+                "Five volunteers per district, each embedded in five Jan Aushadhi Kendras",
+                "Learning in inventory, logistics, customer service and generic medicine literacy"
+            ],
+            "eligibility": [
+                "Volunteers from MY Bharat, NSS, pharmacy colleges and other youth platforms"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Seva%20Se%20Seekhen%20Campaign",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-02"
+        },
+        {
+            "id": "model-youth-gram-sabha",
+            "title": "Model Youth Gram Sabha Initiative",
+            "department": "Ministry of Panchayati Raj with Ministry of Education and Ministry of Tribal Affairs",
+            "category": "education and governance",
+            "scope": "central",
+            "state": null,
+            "description": "Initiative giving students hands-on experience of grassroots democracy through simulated Gram Sabhas in 1,000+ schools; supported by JNVs, EMRSs and state schools.",
+            "benefits": [
+                "Dedicated MYGS portal and training modules",
+                "Learning by doing through mock Gram Sabha sessions",
+                "Plans to extend to urban areas as Model Ward Sabhas"
+            ],
+            "eligibility": [
+                "Students in participating schools"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Model%20Youth%20Gram%20Sabha%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-03"
+        },
+        {
+            "id": "training-of-trainers-programme",
+            "title": "Training of Trainers (ToT) Programme",
+            "department": "Ministry of Panchayati Raj (with IIM Ahmedabad and IIPA)",
+            "category": "governance",
+            "scope": "central",
+            "state": null,
+            "description": "Training initiative under Rashtriya Gram Swaraj Abhiyan to strengthen Panchayats\u0027 Own Source Revenue (OSR) generation.",
+            "benefits": [
+                "Master Trainers from 16 States/UTs trained",
+                "Focus on behavioural insights, strategic revenue planning and local innovation",
+                "Groundwork for a Model OSR Rules Framework and Digital Tax Collection Portal"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Training%20of%20Trainers%20(ToT)%20Programme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-04"
+        },
+        {
+            "id": "nasha-mukt-bharat-abhiyaan",
+            "title": "Nasha Mukt Bharat Abhiyaan (NMBA)",
+            "department": "Ministry of Social Justice and Empowerment",
+            "category": "social welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Nationwide anti-drug campaign launched 15 August 2020 covering prevention, awareness, treatment and rehabilitation.",
+            "benefits": [
+                "Implemented in 272 high-risk districts",
+                "Three-pronged approach: supply reduction (NCB), demand reduction (MoSJE) and treatment (Health Department)",
+                "NMBA app, website and social media outreach",
+                "Partnerships with Art of Living, Brahma Kumaris and ISKCON"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Nasha%20Mukt%20Bharat%20Abhiyaan%20(NMBA)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-05"
+        },
+        {
+            "id": "national-overseas-scholarship-scheme",
+            "title": "National Overseas Scholarship Scheme",
+            "department": "Ministry of Social Justice and Empowerment",
+            "category": "education and scholarships",
+            "scope": "central",
+            "state": null,
+            "description": "Central Sector Scheme enabling students from marginalised communities to pursue Master\u0027s or Ph.D. abroad with financial assistance for tuition, living and other costs.",
+            "benefits": [
+                "125 scholarships per year (115 SC, 6 De-notified Tribes, 4 Labourers/Artisans)",
+                "30% of awards reserved for women",
+                "No more than 10% of slots per state",
+                "Two-phase selection: QS Top 500 first, then broader recognised institutions"
+            ],
+            "eligibility": [
+                "Scheduled Castes, Denotified/Nomadic/Semi-Nomadic Tribes, landless agricultural labourers, traditional artisans",
+                "Bachelor\u0027s (Master\u0027s) or Master\u0027s (Ph.D.) with at least 60%",
+                "Age not more than 35 on 1 April of selection year",
+                "Annual family income up to Rs 8 lakh",
+                "Unconditional admission in a QS Top 500 institution",
+                "Not already studying or settled abroad; maximum 2 children per family"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=National%20Overseas%20Scholarship%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-06"
+        },
+        {
+            "id": "pm-wani",
+            "title": "PM-WANI (Prime Minister\u0027s Wi-Fi Access Network Interface)",
+            "department": "Department of Telecommunications, Ministry of Communications",
+            "category": "digital connectivity",
+            "scope": "central",
+            "state": null,
+            "description": "National public Wi-Fi framework approved by the Union Cabinet on 9 December 2020 to enable affordable broadband through hotspots run by small entrepreneurs.",
+            "benefits": [
+                "No licence, fee or registration needed to run hotspots",
+                "Four-tier architecture: PDOs, PDOAs, App Providers and Central Registry (C-DoT)",
+                "PDOs can use FTTH connections; roaming between PDOAs",
+                "TRAI: retail fibre plans up to 200 Mbps sold to PDOs at no more than twice consumer tariff"
+            ],
+            "eligibility": [
+                "Small shops and local businesses as Public Data Offices"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM-WANI%20(Prime%20Minister\u0027s%20Wi-Fi%20Access%20Network%20Interface)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-07"
+        },
+        {
+            "id": "sanchar-mitra-scheme",
+            "title": "Sanchar Mitra Scheme",
+            "department": "Department of Telecommunications, Ministry of Communications",
+            "category": "telecom and cyber safety",
+            "scope": "central",
+            "state": null,
+            "description": "Volunteer-based outreach using university students as Sanchar Mitras to promote telecom safety and cyber fraud prevention.",
+            "benefits": [
+                "Training by NCA-T and DoT Media Wing in 5G, 6G, AI, cybersecurity and EMF safety",
+                "Possible internships, India Mobile Congress and ITU forum participation",
+                "Active in Assam with IIT, IIIT and NIT partners; pan-India expansion planned"
+            ],
+            "eligibility": [
+                "University students from telecom, electronics, computer science and cybersecurity streams"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Sanchar%20Mitra%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-08"
+        },
+        {
+            "id": "haat-on-wheels",
+            "title": "Haat on Wheels Initiative",
+            "department": "Ministry of Textiles (with NHDC)",
+            "category": "handloom and handicrafts",
+            "scope": "central",
+            "state": null,
+            "description": "Mobile retail platform taking authentic handloom products directly to urban consumers.",
+            "benefits": [
+                "Showcases 116 weaves from different regions",
+                "Mobile vans across Delhi NCR",
+                "Direct-to-consumer model for weavers"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Haat%20on%20Wheels%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-09"
+        },
+        {
+            "id": "pmgsy",
+            "title": "Pradhan Mantri Gram Sadak Yojana (PMGSY)",
+            "department": "Ministry of Rural Development",
+            "category": "rural infrastructure",
+            "scope": "central",
+            "state": null,
+            "description": "Centrally sponsored scheme launched 25 December 2000 for all-weather road connectivity to unconnected rural habitations; completed 25 years in December 2025.",
+            "benefits": [
+                "PMGSY-I to III for connectivity, upgradation and through routes; PMGSY-IV (2024-29) for 25,000 habitations via 62,500 km",
+                "Over 8.25 lakh km sanctioned, nearly 95% completed by December 2025",
+                "Three-tier quality monitoring; GPS and geo-tagged monitoring via OMMAS and e-MARG",
+                "Use of waste plastic, fly ash and bio-bitumen"
+            ],
+            "eligibility": [
+                "Eligible, previously unconnected rural habitations"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Pradhan%20Mantri%20Gram%20Sadak%20Yojana%20(PMGSY)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-10"
+        },
+        {
+            "id": "day-nrlm",
+            "title": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)",
+            "department": "Ministry of Rural Development",
+            "category": "livelihood and poverty alleviation",
+            "scope": "central",
+            "state": null,
+            "description": "Flagship poverty alleviation and women\u0027s empowerment programme launched 2011 (restructured from SGSY; renamed in 2016) built on Self-Help Groups.",
+            "benefits": [
+                "Over 10.05 crore rural women in 90.9 lakh SHGs",
+                "Over Rs 11 lakh crore collateral-free credit with 98% repayment rate",
+                "Community resource persons: Bank Sakhis, Krishi Sakhis, Pashu Sakhis",
+                "DDU-GKY and RSETIs training; over 74 lakh youth trained by mid-2025",
+                "6,000 integrated farming clusters"
+            ],
+            "eligibility": [
+                "Poor rural households, especially women"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Deendayal%20Antyodaya%20Yojana%20-%20National%20Rural%20Livelihoods%20Mission%20(DAY-NRLM)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-11"
+        },
+        {
+            "id": "naksha-capacity-building-programme",
+            "title": "NAKSHA Capacity Building Programme",
+            "department": "Department of Land Resources, Ministry of Rural Development",
+            "category": "land records and governance",
+            "scope": "central",
+            "state": null,
+            "description": "National Geospatial Knowledge-Based Land Survey of Urban Habitations: modernises urban land records; pilot in 2024 across 157 ULBs in 27 States and 3 UTs, inaugurated in Raisen, Madhya Pradesh.",
+            "benefits": [
+                "End-to-end Web-GIS land mapping",
+                "GNSS and Electronic Total Station surveying and drone imagery",
+                "Capacity building of ULB officers at four National Centres of Excellence"
+            ],
+            "eligibility": [
+                "Urban Local Bodies"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=NAKSHA%20Capacity%20Building%20Programme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-12"
+        },
+        {
+            "id": "pm-setu-scheme",
+            "title": "PM-SETU (PM\u0027s Scheme for Empowerment through Technology Upgradation)",
+            "department": "Ministry of Skill Development and Entrepreneurship",
+            "category": "skill development",
+            "scope": "central",
+            "state": null,
+            "description": "Centrally sponsored scheme to upgrade 1,000 government ITIs under a Government-owned, Industry-managed model; project cost Rs 60,000 crore over 2025-28.",
+            "benefits": [
+                "Hub-and-spoke model: 200 hub ITIs each linked to four spokes (800 total)",
+                "Modern infrastructure and industry partner for each cluster",
+                "Hubs serve as centres for trainer training, R\u0026D and start-up incubation"
+            ],
+            "eligibility": [
+                "Government ITIs"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=PM-SETU%20(PM\u0027s%20Scheme%20for%20Empowerment%20through%20Technology%20Upgradation)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-13"
+        },
+        {
+            "id": "soar-program",
+            "title": "SOAR Program",
+            "department": "Ministry of Skill Development and Entrepreneurship (with Ministry of Education)",
+            "category": "skill development",
+            "scope": "central",
+            "state": null,
+            "description": "Skill India Mission initiative to build AI literacy among students of Classes 6-12 and educators.",
+            "benefits": [
+                "Three 15-hour AI modules for students and one 45-hour module for educators",
+                "Ethical AI training",
+                "Rs 500 crore Centre of Excellence for AI in Education (Union Budget 2025-26)",
+                "Integration with Skill India Digital Hub"
+            ],
+            "eligibility": [
+                "School students (Classes 6-12) and educators"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=SOAR%20Program",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-14"
+        },
+        {
+            "id": "pmkvy",
+            "title": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+            "department": "Ministry of Skill Development and Entrepreneurship",
+            "category": "skill development",
+            "scope": "central",
+            "state": null,
+            "description": "Flagship skill scheme first launched in 2015 under the Skill India Mission to train youth in industry-relevant skills.",
+            "benefits": [
+                "Short-Term Training of 3-6 months across 30+ sectors",
+                "Recognition of Prior Learning for artisans, weavers and craftsmen",
+                "PMKVY 4.0 with AI analytics, Academic Bank of Credits and Skill India Digital Hub",
+                "Training in AI, IoT, mechatronics and drones; nearly 45% beneficiaries are women"
+            ],
+            "eligibility": [
+                "Youth and informal workers"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Pradhan%20Mantri%20Kaushal%20Vikas%20Yojana%20(PMKVY)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-15"
+        },
+        {
+            "id": "navya-initiative",
+            "title": "NAVYA (Nurturing Aspirations through Vocational Training for Young Adolescent Girls)",
+            "department": "Ministry of Women and Child Development with Ministry of Skill Development and Entrepreneurship",
+            "category": "skill development",
+            "scope": "central",
+            "state": null,
+            "description": "Pilot programme skilling adolescent girls in non-traditional job roles, implemented in 27 districts across 19 States.",
+            "benefits": [
+                "Vocational training with PMKVY certification",
+                "Leverages PMKVY and PM Vishwakarma Yojana platforms",
+                "Aims to build confidence and economic independence"
+            ],
+            "eligibility": [
+                "Girls aged 16-18 with at least Class 10 qualification"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=NAVYA%20(Nurturing%20Aspirations%20through%20Vocational%20Training%20for%20Young%20Adolescent%20Girls)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-16"
+        },
+        {
+            "id": "spark-4-0",
+            "title": "SPARK 4.0 (Studentship Program for Ayurveda Research Ken)",
+            "department": "Ministry of Ayush (CCRAS)",
+            "category": "traditional medicine research",
+            "scope": "central",
+            "state": null,
+            "description": "Fourth edition of CCRAS\u0027s initiative encouraging research orientation among BAMS undergraduates.",
+            "benefits": [
+                "300 studentships of Rs 50,000 each (Rs 25,000 per month for two months)",
+                "Faculty-guided short-term research projects",
+                "Certificate on completion"
+            ],
+            "eligibility": [
+                "BAMS students in NCISM-recognised colleges"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=SPARK%204.0%20(Studentship%20Program%20for%20Ayurveda%20Research%20Ken)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-17"
+        },
+        {
+            "id": "shilp-didi-programme",
+            "title": "Shilp Didi Programme",
+            "department": "Ministry of Textiles (Development Commissioner Handicrafts)",
+            "category": "handicrafts and women empowerment",
+            "scope": "central",
+            "state": null,
+            "description": "Programme launched in 2024 (100-day pilot from June 2024) to economically empower women artisans.",
+            "benefits": [
+                "E-training in entrepreneurship, compliance, social media and e-commerce",
+                "Marketing via Dilli Haat and craft fairs; e-commerce integration",
+                "Baseline of 100 women artisans from 72 districts in 23 states across 30 handicrafts"
+            ],
+            "eligibility": [
+                "Women artisans"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Shilp%20Didi%20Programme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-18"
+        },
+        {
+            "id": "tex-ramps-scheme",
+            "title": "Tex-RAMPS Scheme",
+            "department": "Ministry of Textiles",
+            "category": "textiles",
+            "scope": "central",
+            "state": null,
+            "description": "Central Sector Scheme (Rs 305 crore, 2025-31) for research, assessment, monitoring, planning and start-up support in textiles.",
+            "benefits": [
+                "R\u0026D in smart textiles and sustainability",
+                "India-Size project and Integrated Textiles Statistical System (ITSS)",
+                "State-level capacity development",
+                "Funding for incubators, hackathons and academia-industry partnerships"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Tex-RAMPS%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-19"
+        },
+        {
+            "id": "mera-gaon-meri-dharohar",
+            "title": "Mera Gaon Meri Dharohar (MGMD) Initiative",
+            "department": "Ministry of Culture (IGNCA)",
+            "category": "culture",
+            "scope": "central",
+            "state": null,
+            "description": "Cultural mapping project launched June 2023 to document intangible cultural heritage of 6.5 lakh villages, part of the National Mission on Cultural Mapping.",
+            "benefits": [
+                "Cultural database of over 4.7 lakh villages",
+                "360-degree video documentation of 750 villages",
+                "MGMD Web Portal as National Cultural Workplace with artist registration and links to welfare schemes"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Mera%20Gaon%20Meri%20Dharohar%20(MGMD)%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-20"
+        },
+        {
+            "id": "shakti-scholars-ncw-fellowship",
+            "title": "SHAKTI Scholars - NCW Young Research Fellowship",
+            "department": "Ministry of Women and Child Development (National Commission for Women)",
+            "category": "research and fellowships",
+            "scope": "central",
+            "state": null,
+            "description": "Six-month grant-based research fellowship for young scholars researching issues affecting women.",
+            "benefits": [
+                "Research grant of Rs 1 lakh released in phases",
+                "Themes: women\u0027s safety, gender-based violence and POSH, legal rights, cyber safety, health, economic empowerment, women\u0027s leadership"
+            ],
+            "eligibility": [
+                "Indian citizens aged 21-30",
+                "Minimum graduation from a recognised institution",
+                "Preference to post-graduation, M.Phil. or PhD candidates in relevant disciplines"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=SHAKTI%20Scholars%20-%20NCW%20Young%20Research%20Fellowship",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-21"
+        },
+        {
+            "id": "icds",
+            "title": "Integrated Child Development Services (ICDS)",
+            "department": "Ministry of Women and Child Development",
+            "category": "women and child welfare",
+            "scope": "central",
+            "state": null,
+            "description": "India\u0027s largest early childhood care and nutrition programme, launched 2 October 1975 in pilot blocks Dharani (Amravati) and Dharavi (Mumbai), delivered through Anganwadi Centres.",
+            "benefits": [
+                "Six services: supplementary nutrition, pre-school education, health check-ups, immunisation, referral services, nutrition and health education",
+                "Nearly 14 lakh Anganwadi Centres; Maharashtra runs 10 lakh+ Anganwadi and mini-Anganwadi centres"
+            ],
+            "eligibility": [
+                "Children below 6, pregnant women, lactating mothers and women aged 15-45"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Integrated%20Child%20Development%20Services%20(ICDS)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-22"
+        },
+        {
+            "id": "repm-scheme",
+            "title": "Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnets (REPM)",
+            "department": "Ministry of Mines",
+            "category": "industry and critical minerals",
+            "scope": "central",
+            "state": null,
+            "description": "First-of-its-kind scheme with Rs 7,280 crore outlay to build a domestic supply chain from rare-earth oxides to sintered NdFeB magnets; 6,000 MTPA capacity, 5 beneficiaries (up to 1,200 MTPA each) via global bidding.",
+            "benefits": [
+                "Rs 6,450 crore sales-linked incentives over 5 years",
+                "Rs 750 crore capital subsidy",
+                "7-year scheme: 2-year gestation plus 5-year incentive period"
+            ],
+            "eligibility": [
+                "Manufacturers selected via global competitive bidding"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Scheme%20to%20Promote%20Manufacturing%20of%20Sintered%20Rare%20Earth%20Permanent%20Magnets%20(REPM)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-23"
+        },
+        {
+            "id": "national-critical-mineral-mission",
+            "title": "National Critical Mineral Mission (NCMM) / Critical Mineral Recycling",
+            "department": "Ministry of Mines",
+            "category": "industry and critical minerals",
+            "scope": "central",
+            "state": null,
+            "description": "Mission announced in Union Budget 2024-25 and approved by the Cabinet with Rs 34,300 crore (Rs 16,300 crore government plus Rs 18,000 crore from PSUs and private sector) to strengthen the critical minerals supply chain.",
+            "benefits": [
+                "Covers exploration, mining, beneficiation, processing and recycling",
+                "Mineral processing parks and recycling hubs",
+                "Financial incentives for exploration and recovery",
+                "National stockpile and Centres of Excellence"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=National%20Critical%20Mineral%20Mission%20(NCMM)%20%2F%20Critical%20Mineral%20Recycling",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-24"
+        },
+        {
+            "id": "pm-dhan-dhaanya-krishi-yojana",
+            "title": "Pradhan Mantri Dhan-Dhaanya Krishi Yojana (PMDDKY)",
+            "department": "Ministry of Agriculture and Farmers\u0027 Welfare",
+            "category": "agriculture",
+            "scope": "central",
+            "state": null,
+            "description": "Agricultural transformation mission with Rs 1.44 lakh crore over six years (Rs 24,000 crore annually, 2025-31), merging 36 schemes under one digital framework.",
+            "benefits": [
+                "Targets 20-30% productivity increase and post-harvest losses below 5%",
+                "IoT, drones and AI dashboards; 117 KPIs tracked",
+                "10,000 Women Producer Groups benefitting 5 lakh women farmers",
+                "International training for 500 farmers in Israel, Japan and the Netherlands"
+            ],
+            "eligibility": [
+                "Focus on 100 underperforming districts identified by NITI Aayog; priority to women farmers, youth agripreneurs and FPOs"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Pradhan%20Mantri%20Dhan-Dhaanya%20Krishi%20Yojana%20(PMDDKY)",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-25"
+        },
+        {
+            "id": "udan-scheme",
+            "title": "UDAN (Ude Desh ka Aam Nagrik) Scheme",
+            "department": "Ministry of Civil Aviation",
+            "category": "transport",
+            "scope": "central",
+            "state": null,
+            "description": "Regional Connectivity Scheme introduced 21 October 2016 under NCAP; first flight on 27 April 2017 between Shimla and Delhi.",
+            "benefits": [
+                "Viability Gap Funding and airfare cap for affordable fares",
+                "Airport charge waivers and tax concessions on ATF",
+                "UDAN 5.5 and Seaplane Guidelines (2024) extending to water aerodromes and heliports"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=UDAN%20(Ude%20Desh%20ka%20Aam%20Nagrik)%20Scheme",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-26"
+        },
+        {
+            "id": "sampoornata-abhiyan-2-0",
+            "title": "Sampoornata Abhiyan 2.0",
+            "department": "NITI Aayog",
+            "category": "development",
+            "scope": "central",
+            "state": null,
+            "description": "Three-month campaign (28 January 2026 to 14 April 2026) for 100% saturation of key indicators in 112 Aspirational Districts and 513 Aspirational Blocks.",
+            "benefits": [
+                "6 block KPIs: supplementary nutrition, growth monitoring, Anganwadi toilets, drinking water, girls\u0027 toilets in schools, FMD vaccination",
+                "5 district KPIs: newborn weighing, TB notification, VHSND/UHSND, school girls\u0027 toilets, livestock vaccination",
+                "Monthly tracking and healthy competition"
+            ],
+            "eligibility": [
+                "Aspirational Districts and Blocks"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Sampoornata%20Abhiyan%202.0",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-27"
+        },
+        {
+            "id": "we-rise-initiative",
+            "title": "We Rise Initiative",
+            "department": "NITI Aayog Women Entrepreneurship Platform (with DP World)",
+            "category": "women entrepreneurship",
+            "scope": "central",
+            "state": null,
+            "description": "Public-private initiative under the Award to Reward framework to make women-led MSMEs export-ready.",
+            "benefits": [
+                "Mentoring of 100 women entrepreneurs",
+                "Showcase at Bharat Mart, Dubai (Jebel Ali Free Zone)",
+                "Guidance on trade compliance, branding and cross-border logistics"
+            ],
+            "eligibility": [
+                "High-potential women-led MSMEs"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=We%20Rise%20Initiative",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-02-28"
+        },
+        {
+            "id": "nuclear-energy-mission",
+            "title": "Nuclear Energy Mission",
+            "department": "Department of Atomic Energy",
+            "category": "energy",
+            "scope": "central",
+            "state": null,
+            "description": "Mission announced in Union Budget 2025-26 to scale up nuclear power with focus on Small Modular Reactors (SMRs); target about 100 GW by 2047.",
+            "benefits": [
+                "Rs 20,000 crore for SMR R\u0026D and deployment (FY2025-26)",
+                "At least 5 indigenous SMRs by 2033",
+                "BARC designs: BSMR-200, SMR-55 and a ~5 MW high-temperature gas-cooled reactor for hydrogen"
+            ],
+            "eligibility": [],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=Nuclear%20Energy%20Mission",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-01"
+        },
+        {
+            "id": "maha-medtech-mission",
+            "title": "MAHA-MedTech Mission",
+            "department": "ANRF, ICMR and Bill \u0026 Melinda Gates Foundation",
+            "category": "health technology",
+            "scope": "central",
+            "state": null,
+            "description": "Mission for Advancement in High-Impact Areas - MedTech to accelerate innovation and manufacturing of medical technologies.",
+            "benefits": [
+                "Funding of Rs 5-25 crore per project (up to Rs 50 crore in exceptional cases)",
+                "Covers devices, diagnostics, implants, AI/ML tools, robotics and assistive technologies",
+                "Patent Mitra, MedTech Mitra and a Clinical Trial Network"
+            ],
+            "eligibility": [
+                "Startups, MSMEs, academia, hospitals and industry collaborations; concept notes Sept-Nov 2025, full proposals from Dec 2025"
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": null,
+            "source_url": "https://www.myscheme.gov.in/search?query=MAHA-MedTech%20Mission",
+            "source_org": "myScheme, National Government Scheme Discovery Platform",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-02"
+        },
+        {
+            "id": "pm-kisan",
+            "title": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+            "department": "Ministry of Agriculture and Farmers Welfare",
+            "category": "agriculture",
+            "scope": "central",
+            "state": null,
+            "description": "Income support scheme providing eligible landholding farmer families Rs 6,000 annually in three equal instalments through DBT.",
+            "benefits": [
+                "Income support scheme providing eligible landholding farmer families Rs 6,000 annually in three equal instalments through DBT."
+            ],
+            "eligibility": [
+                "Eligible landholding farmer families, subject to scheme exclusions."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmkisan.gov.in/",
+            "source_url": "https://pmkisan.gov.in/",
+            "source_org": "Ministry of Agriculture and Farmers Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-03"
+        },
+        {
+            "id": "pmfby",
+            "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+            "department": "Ministry of Agriculture and Farmers Welfare",
+            "category": "agriculture",
+            "scope": "central",
+            "state": null,
+            "description": "Crop insurance scheme providing risk cover and financial support to farmers for crop losses caused by notified natural risks.",
+            "benefits": [
+                "Crop insurance scheme providing risk cover and financial support to farmers for crop losses caused by notified natural risks."
+            ],
+            "eligibility": [
+                "Farmers cultivating notified crops in notified areas during an insured season."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmfby.gov.in/",
+            "source_url": "https://pmfby.gov.in/",
+            "source_org": "Ministry of Agriculture and Farmers Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-04"
+        },
+        {
+            "id": "pmay-g",
+            "title": "Pradhan Mantri Awaas Yojana - Gramin (PMAY-G)",
+            "department": "Ministry of Rural Development",
+            "category": "housing",
+            "scope": "central",
+            "state": null,
+            "description": "Rural housing programme supporting eligible rural households to construct pucca houses with basic amenities.",
+            "benefits": [
+                "Rural housing programme supporting eligible rural households to construct pucca houses with basic amenities."
+            ],
+            "eligibility": [
+                "Eligible rural households identified under current programme rules."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmayg.dord.gov.in/",
+            "source_url": "https://pmayg.dord.gov.in/",
+            "source_org": "Ministry of Rural Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-05"
+        },
+        {
+            "id": "mgnrega",
+            "title": "Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA)",
+            "department": "Ministry of Rural Development",
+            "category": "rural employment",
+            "scope": "central",
+            "state": null,
+            "description": "Provides a legal guarantee of up to 100 days of wage employment in a financial year to rural households whose adult members volunteer for unskilled manual work.",
+            "benefits": [
+                "Provides a legal guarantee of up to 100 days of wage employment in a financial year to rural households whose adult members volunteer for unskilled manual work."
+            ],
+            "eligibility": [
+                "Adult members of rural households willing to undertake unskilled manual work."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://nrega.nic.in/",
+            "source_url": "https://nrega.nic.in/",
+            "source_org": "Ministry of Rural Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-06"
+        },
+        {
+            "id": "pmjay",
+            "title": "Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health",
+            "scope": "central",
+            "state": null,
+            "description": "Provides health cover for eligible families for secondary and tertiary hospital care at empanelled facilities.",
+            "benefits": [
+                "Provides health cover for eligible families for secondary and tertiary hospital care at empanelled facilities."
+            ],
+            "eligibility": [
+                "Families identified as eligible under the scheme database and applicable rules."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmjay.gov.in/",
+            "source_url": "https://pmjay.gov.in/",
+            "source_org": "Ministry of Health and Family Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-07"
+        },
+        {
+            "id": "pmjdy",
+            "title": "Pradhan Mantri Jan-Dhan Yojana (PMJDY)",
+            "department": "Department of Financial Services, Ministry of Finance",
+            "category": "financial inclusion",
+            "scope": "central",
+            "state": null,
+            "description": "National financial inclusion mission enabling access to basic savings accounts and related financial services.",
+            "benefits": [
+                "National financial inclusion mission enabling access to basic savings accounts and related financial services."
+            ],
+            "eligibility": [
+                "Individuals without a bank account may open a basic savings account at a bank or Bank Mitra."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.pmjdy.gov.in/scheme",
+            "source_url": "https://www.pmjdy.gov.in/scheme",
+            "source_org": "Department of Financial Services, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-08"
+        },
+        {
+            "id": "pmjjby",
+            "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+            "department": "Department of Financial Services, Ministry of Finance",
+            "category": "insurance",
+            "scope": "central",
+            "state": null,
+            "description": "Renewable life insurance scheme offered through participating banks and post offices.",
+            "benefits": [
+                "Renewable life insurance scheme offered through participating banks and post offices."
+            ],
+            "eligibility": [
+                "Eligible individual savings bank account holders aged 18 to 50 years, subject to scheme terms."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://jansuraksha.gov.in/",
+            "source_url": "https://jansuraksha.gov.in/",
+            "source_org": "Department of Financial Services, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-09"
+        },
+        {
+            "id": "pmsby",
+            "title": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
+            "department": "Department of Financial Services, Ministry of Finance",
+            "category": "insurance",
+            "scope": "central",
+            "state": null,
+            "description": "Renewable accident insurance scheme offered through participating banks and post offices.",
+            "benefits": [
+                "Renewable accident insurance scheme offered through participating banks and post offices."
+            ],
+            "eligibility": [
+                "Eligible individual savings bank account holders aged 18 to 70 years, subject to scheme terms."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://jansuraksha.gov.in/",
+            "source_url": "https://jansuraksha.gov.in/",
+            "source_org": "Department of Financial Services, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-10"
+        },
+        {
+            "id": "mudra",
+            "title": "Pradhan Mantri MUDRA Yojana (PMMY)",
+            "department": "Department of Financial Services, Ministry of Finance",
+            "category": "livelihood and credit",
+            "scope": "central",
+            "state": null,
+            "description": "Facilitates collateral-free institutional credit for eligible micro and small non-corporate, non-farm income-generating activities through lending institutions.",
+            "benefits": [
+                "Facilitates collateral-free institutional credit for eligible micro and small non-corporate, non-farm income-generating activities through lending institutions."
+            ],
+            "eligibility": [
+                "Eligible micro enterprises and entrepreneurs applying through participating lenders."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.mudra.org.in/",
+            "source_url": "https://www.mudra.org.in/",
+            "source_org": "Department of Financial Services, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-11"
+        },
+        {
+            "id": "stand-up-india",
+            "title": "Stand-Up India Scheme",
+            "department": "Department of Financial Services, Ministry of Finance",
+            "category": "entrepreneurship and credit",
+            "scope": "central",
+            "state": null,
+            "description": "Facilitates bank loans for greenfield enterprises promoted by women and Scheduled Caste or Scheduled Tribe entrepreneurs.",
+            "benefits": [
+                "Facilitates bank loans for greenfield enterprises promoted by women and Scheduled Caste or Scheduled Tribe entrepreneurs."
+            ],
+            "eligibility": [
+                "Women and SC/ST entrepreneurs aged over 18 setting up a greenfield enterprise, subject to scheme criteria."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.standupmitra.in/",
+            "source_url": "https://www.standupmitra.in/",
+            "source_org": "Department of Financial Services, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-12"
+        },
+        {
+            "id": "pm-vishwakarma",
+            "title": "PM Vishwakarma",
+            "department": "Ministry of Micro, Small and Medium Enterprises",
+            "category": "skill development and credit",
+            "scope": "central",
+            "state": null,
+            "description": "Supports traditional artisans and craftspeople through recognition, training, toolkit incentive, concessional credit and market linkages.",
+            "benefits": [
+                "Supports traditional artisans and craftspeople through recognition, training, toolkit incentive, concessional credit and market linkages."
+            ],
+            "eligibility": [
+                "Self-employed artisans in one of the 18 notified trades, subject to age and household rules."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmvishwakarma.gov.in/",
+            "source_url": "https://pmvishwakarma.gov.in/",
+            "source_org": "Ministry of Micro, Small and Medium Enterprises",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-13"
+        },
+        {
+            "id": "pm-poshan",
+            "title": "PM POSHAN (Pradhan Mantri Poshan Shakti Nirman)",
+            "department": "Department of School Education and Literacy, Ministry of Education",
+            "category": "education and nutrition",
+            "scope": "central",
+            "state": null,
+            "description": "Provides cooked meals to eligible children in government and government-aided schools to improve nutrition and school participation.",
+            "benefits": [
+                "Provides cooked meals to eligible children in government and government-aided schools to improve nutrition and school participation."
+            ],
+            "eligibility": [
+                "Children in eligible classes and schools covered by the scheme."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmposhan.education.gov.in/",
+            "source_url": "https://pmposhan.education.gov.in/",
+            "source_org": "Department of School Education and Literacy, Ministry of Education",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-14"
+        },
+        {
+            "id": "samagra-shiksha",
+            "title": "Samagra Shiksha",
+            "department": "Department of School Education and Literacy, Ministry of Education",
+            "category": "education",
+            "scope": "central",
+            "state": null,
+            "description": "Integrated school education programme supporting access, equity and quality from pre-school through senior secondary level.",
+            "benefits": [
+                "Integrated school education programme supporting access, equity and quality from pre-school through senior secondary level."
+            ],
+            "eligibility": [
+                "School education institutions and learners covered by the programme through States and UTs."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://samagra.education.gov.in/",
+            "source_url": "https://samagra.education.gov.in/",
+            "source_org": "Department of School Education and Literacy, Ministry of Education",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-15"
+        },
+        {
+            "id": "pm-matru-vandana",
+            "title": "Pradhan Mantri Matru Vandana Yojana (PMMVY)",
+            "department": "Ministry of Women and Child Development",
+            "category": "women and child welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Maternity benefit scheme providing eligible pregnant and lactating women cash incentives through direct benefit transfer.",
+            "benefits": [
+                "Maternity benefit scheme providing eligible pregnant and lactating women cash incentives through direct benefit transfer."
+            ],
+            "eligibility": [
+                "Eligible pregnant women and lactating mothers meeting the scheme criteria."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna",
+            "source_url": "https://www.wcd.gov.in/women/pradhan-mantri-matru-vandana-yojna",
+            "source_org": "Ministry of Women and Child Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-16"
+        },
+        {
+            "id": "mission-shakti",
+            "title": "Mission Shakti",
+            "department": "Ministry of Women and Child Development",
+            "category": "women empowerment",
+            "scope": "central",
+            "state": null,
+            "description": "Umbrella programme for women’s safety, security and empowerment, comprising Sambal and Samarthya components.",
+            "benefits": [
+                "Umbrella programme for women’s safety, security and empowerment, comprising Sambal and Samarthya components."
+            ],
+            "eligibility": [
+                "Women and girls accessing services through the scheme components."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.wcd.gov.in/women/mission-shakti",
+            "source_url": "https://www.wcd.gov.in/women/mission-shakti",
+            "source_org": "Ministry of Women and Child Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-17"
+        },
+        {
+            "id": "sukanya-samriddhi",
+            "title": "Sukanya Samriddhi Account Scheme",
+            "department": "Department of Economic Affairs, Ministry of Finance",
+            "category": "savings",
+            "scope": "central",
+            "state": null,
+            "description": "Small savings scheme enabling deposits in an account opened for a girl child, with tax benefits under applicable law.",
+            "benefits": [
+                "Small savings scheme enabling deposits in an account opened for a girl child, with tax benefits under applicable law."
+            ],
+            "eligibility": [
+                "A guardian may open an account for a girl child who has not attained 10 years of age."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.indiapost.gov.in/Financial/pages/content/post-office-saving-schemes.aspx",
+            "source_url": "https://www.indiapost.gov.in/Financial/pages/content/post-office-saving-schemes.aspx",
+            "source_org": "Department of Economic Affairs, Ministry of Finance",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-18"
+        },
+        {
+            "id": "jsy",
+            "title": "Janani Suraksha Yojana (JSY)",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "maternal health",
+            "scope": "central",
+            "state": null,
+            "description": "Conditional cash transfer scheme promoting institutional delivery to reduce maternal and neonatal mortality.",
+            "benefits": [
+                "Conditional cash transfer scheme promoting institutional delivery to reduce maternal and neonatal mortality."
+            ],
+            "eligibility": [
+                "Pregnant women meeting state-specific eligibility criteria, with special focus on low-performing states."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://nhm.gov.in/index1.php?lang=1\u0026level=3\u0026sublinkid=841\u0026lid=309",
+            "source_url": "https://nhm.gov.in/index1.php?lang=1\u0026level=3\u0026sublinkid=841\u0026lid=309",
+            "source_org": "Ministry of Health and Family Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-19"
+        },
+        {
+            "id": "mission-indradhanush",
+            "title": "Mission Indradhanush",
+            "department": "Ministry of Health and Family Welfare",
+            "category": "health and immunisation",
+            "scope": "central",
+            "state": null,
+            "description": "Immunisation initiative seeking to improve coverage among children and pregnant women who are unvaccinated or partially vaccinated.",
+            "benefits": [
+                "Immunisation initiative seeking to improve coverage among children and pregnant women who are unvaccinated or partially vaccinated."
+            ],
+            "eligibility": [
+                "Unvaccinated or partially vaccinated children and pregnant women in identified areas."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://mohfw.gov.in/",
+            "source_url": "https://mohfw.gov.in/",
+            "source_org": "Ministry of Health and Family Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-20"
+        },
+        {
+            "id": "jal-jeevan",
+            "title": "Jal Jeevan Mission",
+            "department": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+            "category": "water and sanitation",
+            "scope": "central",
+            "state": null,
+            "description": "Programme supporting functional household tap connections and sustainable drinking water supply in rural areas.",
+            "benefits": [
+                "Programme supporting functional household tap connections and sustainable drinking water supply in rural areas."
+            ],
+            "eligibility": [
+                "Rural households and village institutions in participating States and UTs."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://jaljeevanmission.gov.in/",
+            "source_url": "https://jaljeevanmission.gov.in/",
+            "source_org": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-21"
+        },
+        {
+            "id": "sbm-grameen",
+            "title": "Swachh Bharat Mission (Grameen)",
+            "department": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+            "category": "sanitation",
+            "scope": "central",
+            "state": null,
+            "description": "Rural sanitation programme supporting open-defecation-free sustainability and solid and liquid waste management.",
+            "benefits": [
+                "Rural sanitation programme supporting open-defecation-free sustainability and solid and liquid waste management."
+            ],
+            "eligibility": [
+                "Rural communities and local bodies implementing sanitation activities."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://swachhbharatmission.ddws.gov.in/",
+            "source_url": "https://swachhbharatmission.ddws.gov.in/",
+            "source_org": "Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-22"
+        },
+        {
+            "id": "pm-matsya-sampada",
+            "title": "Pradhan Mantri Matsya Sampada Yojana (PMMSY)",
+            "department": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying",
+            "category": "fisheries",
+            "scope": "central",
+            "state": null,
+            "description": "Scheme supporting sustainable development of fisheries, aquaculture, infrastructure and fishers’ welfare.",
+            "benefits": [
+                "Scheme supporting sustainable development of fisheries, aquaculture, infrastructure and fishers’ welfare."
+            ],
+            "eligibility": [
+                "Fishers, fish farmers, fish-worker groups, cooperatives and eligible enterprises."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmmsy.dof.gov.in/",
+            "source_url": "https://pmmsy.dof.gov.in/",
+            "source_org": "Department of Fisheries, Ministry of Fisheries, Animal Husbandry and Dairying",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-23"
+        },
+        {
+            "id": "pm-kisan-sampada",
+            "title": "Pradhan Mantri Kisan Sampada Yojana (PMKSY)",
+            "department": "Ministry of Food Processing Industries",
+            "category": "food processing",
+            "scope": "central",
+            "state": null,
+            "description": "Umbrella scheme supporting food processing infrastructure, value chains and reduction of post-harvest losses.",
+            "benefits": [
+                "Umbrella scheme supporting food processing infrastructure, value chains and reduction of post-harvest losses."
+            ],
+            "eligibility": [
+                "Eligible food processing businesses, organisations and infrastructure projects under component guidelines."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.mofpi.gov.in/Schemes/pradhan-mantri-kisan-sampada-yojana",
+            "source_url": "https://www.mofpi.gov.in/Schemes/pradhan-mantri-kisan-sampada-yojana",
+            "source_org": "Ministry of Food Processing Industries",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-24"
+        },
+        {
+            "id": "pm-kusum",
+            "title": "PM-KUSUM",
+            "department": "Ministry of New and Renewable Energy",
+            "category": "agriculture and renewable energy",
+            "scope": "central",
+            "state": null,
+            "description": "Supports decentralised solar power plants, standalone solar agriculture pumps and solarisation of grid-connected agricultural pumps.",
+            "benefits": [
+                "Supports decentralised solar power plants, standalone solar agriculture pumps and solarisation of grid-connected agricultural pumps."
+            ],
+            "eligibility": [
+                "Farmers, farmer groups, cooperatives, panchayats and eligible project developers under component rules."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmkusum.mnre.gov.in/",
+            "source_url": "https://pmkusum.mnre.gov.in/",
+            "source_org": "Ministry of New and Renewable Energy",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-25"
+        },
+        {
+            "id": "soil-health-card",
+            "title": "Soil Health Card Scheme",
+            "department": "Department of Agriculture and Farmers Welfare",
+            "category": "agriculture",
+            "scope": "central",
+            "state": null,
+            "description": "Provides soil nutrient status and crop-wise recommendations to support balanced fertiliser use and soil management.",
+            "benefits": [
+                "Provides soil nutrient status and crop-wise recommendations to support balanced fertiliser use and soil management."
+            ],
+            "eligibility": [
+                "Farmers whose soil samples are collected and tested through the programme."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://soilhealth.dac.gov.in/",
+            "source_url": "https://soilhealth.dac.gov.in/",
+            "source_org": "Department of Agriculture and Farmers Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-26"
+        },
+        {
+            "id": "kisan-credit-card",
+            "title": "Kisan Credit Card (KCC) Scheme",
+            "department": "Department of Agriculture and Farmers Welfare",
+            "category": "agriculture and credit",
+            "scope": "central",
+            "state": null,
+            "description": "Enables eligible farmers to access timely bank credit for cultivation and allied activities through participating lenders.",
+            "benefits": [
+                "Enables eligible farmers to access timely bank credit for cultivation and allied activities through participating lenders."
+            ],
+            "eligibility": [
+                "Farmers and eligible allied-activity borrowers meeting lender and scheme requirements."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.myscheme.gov.in/search?query=Kisan%20Credit%20Card%20(KCC)%20Scheme",
+            "source_url": "https://www.myscheme.gov.in/search?query=Kisan%20Credit%20Card%20(KCC)%20Scheme",
+            "source_org": "Department of Agriculture and Farmers Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-27"
+        },
+        {
+            "id": "agri-infrastructure-fund",
+            "title": "Agriculture Infrastructure Fund (AIF)",
+            "department": "Department of Agriculture and Farmers Welfare",
+            "category": "agriculture and infrastructure",
+            "scope": "central",
+            "state": null,
+            "description": "Financing facility supporting investment in post-harvest management infrastructure and community farming assets.",
+            "benefits": [
+                "Financing facility supporting investment in post-harvest management infrastructure and community farming assets."
+            ],
+            "eligibility": [
+                "Eligible farmers, FPOs, cooperatives, agri-entrepreneurs and other permitted entities."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://agriinfra.dac.gov.in/",
+            "source_url": "https://agriinfra.dac.gov.in/",
+            "source_org": "Department of Agriculture and Farmers Welfare",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-28"
+        },
+        {
+            "id": "rashtriya-gokul-mission",
+            "title": "Rashtriya Gokul Mission",
+            "department": "Department of Animal Husbandry and Dairying",
+            "category": "animal husbandry",
+            "scope": "central",
+            "state": null,
+            "description": "Programme for development and conservation of indigenous bovine breeds and improvement of bovine productivity.",
+            "benefits": [
+                "Programme for development and conservation of indigenous bovine breeds and improvement of bovine productivity."
+            ],
+            "eligibility": [
+                "Implementing agencies and beneficiaries under approved programme components."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://dahd.gov.in/schemes/programmes/rashtriya-gokul-mission",
+            "source_url": "https://dahd.gov.in/schemes/programmes/rashtriya-gokul-mission",
+            "source_org": "Department of Animal Husbandry and Dairying",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-29"
+        },
+        {
+            "id": "pmfme",
+            "title": "PM Formalisation of Micro Food Processing Enterprises Scheme (PMFME)",
+            "department": "Ministry of Food Processing Industries",
+            "category": "food processing",
+            "scope": "central",
+            "state": null,
+            "description": "Supports formalisation and upgrading of micro food processing enterprises through credit-linked subsidy and capacity building.",
+            "benefits": [
+                "Supports formalisation and upgrading of micro food processing enterprises through credit-linked subsidy and capacity building."
+            ],
+            "eligibility": [
+                "Micro food processing units, SHGs, FPOs and cooperatives meeting component criteria."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmfme.mofpi.gov.in/",
+            "source_url": "https://pmfme.mofpi.gov.in/",
+            "source_org": "Ministry of Food Processing Industries",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-30"
+        },
+        {
+            "id": "pm-surya-ghar",
+            "title": "PM-Surya Ghar: Muft Bijli Yojana",
+            "department": "Ministry of New and Renewable Energy",
+            "category": "energy",
+            "scope": "central",
+            "state": null,
+            "description": "Supports residential rooftop solar installation through central financial assistance and related implementation components.",
+            "benefits": [
+                "Supports residential rooftop solar installation through central financial assistance and related implementation components."
+            ],
+            "eligibility": [
+                "Residential electricity consumers applying through the national portal and meeting scheme requirements."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmsuryaghar.gov.in/",
+            "source_url": "https://pmsuryaghar.gov.in/",
+            "source_org": "Ministry of New and Renewable Energy",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-03-31"
+        },
+        {
+            "id": "pmay-u",
+            "title": "Pradhan Mantri Awas Yojana - Urban 2.0 (PMAY-U 2.0)",
+            "department": "Ministry of Housing and Urban Affairs",
+            "category": "housing",
+            "scope": "central",
+            "state": null,
+            "description": "Urban housing programme supporting eligible families through assistance under notified verticals to address housing needs.",
+            "benefits": [
+                "Urban housing programme supporting eligible families through assistance under notified verticals to address housing needs."
+            ],
+            "eligibility": [
+                "Eligible urban families meeting income, house ownership and other scheme conditions."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmay-urban.gov.in/",
+            "source_url": "https://pmay-urban.gov.in/",
+            "source_org": "Ministry of Housing and Urban Affairs",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-01"
+        },
+        {
+            "id": "pm-jan-vikas",
+            "title": "Pradhan Mantri Jan Vikas Karyakram (PMJVK)",
+            "department": "Ministry of Minority Affairs",
+            "category": "development",
+            "scope": "central",
+            "state": null,
+            "description": "Area development programme supporting community infrastructure in identified areas with concentration of minority communities.",
+            "benefits": [
+                "Area development programme supporting community infrastructure in identified areas with concentration of minority communities."
+            ],
+            "eligibility": [
+                "Projects proposed by eligible implementing agencies in areas meeting programme criteria."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://pmjvk.minorityaffairs.gov.in/",
+            "source_url": "https://pmjvk.minorityaffairs.gov.in/",
+            "source_org": "Ministry of Minority Affairs",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-02"
+        },
+        {
+            "id": "pm-yasasvi",
+            "title": "PM YASASVI",
+            "department": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment",
+            "category": "education",
+            "scope": "central",
+            "state": null,
+            "description": "Scholarship programmes supporting eligible students from OBC, EBC and DNT communities.",
+            "benefits": [
+                "Scholarship programmes supporting eligible students from OBC, EBC and DNT communities."
+            ],
+            "eligibility": [
+                "Students meeting the relevant school or college scheme criteria, including category and income requirements."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://scholarships.gov.in/",
+            "source_url": "https://scholarships.gov.in/",
+            "source_org": "Department of Social Justice and Empowerment, Ministry of Social Justice and Empowerment",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-03"
+        },
+        {
+            "id": "pmapprenticeship",
+            "title": "National Apprenticeship Promotion Scheme (NAPS)",
+            "department": "Ministry of Skill Development and Entrepreneurship",
+            "category": "skill development and employment",
+            "scope": "central",
+            "state": null,
+            "description": "Promotes apprenticeship training by sharing prescribed stipend support with employers and supporting apprenticeship onboarding.",
+            "benefits": [
+                "Promotes apprenticeship training by sharing prescribed stipend support with employers and supporting apprenticeship onboarding."
+            ],
+            "eligibility": [
+                "Apprentices and establishments registered under applicable apprenticeship rules."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.apprenticeshipindia.gov.in/",
+            "source_url": "https://www.apprenticeshipindia.gov.in/",
+            "source_org": "Ministry of Skill Development and Entrepreneurship",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-04"
+        },
+        {
+            "id": "pm-usp-csss",
+            "title": "PM-USP Central Sector Scheme of Scholarship for College and University Students",
+            "department": "Department of Higher Education, Ministry of Education",
+            "category": "education",
+            "scope": "central",
+            "state": null,
+            "description": "Merit-based scholarship support for eligible students pursuing higher education.",
+            "benefits": [
+                "Merit-based scholarship support for eligible students pursuing higher education."
+            ],
+            "eligibility": [
+                "Students meeting board merit, income, course and other scheme requirements."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://scholarships.gov.in/",
+            "source_url": "https://scholarships.gov.in/",
+            "source_org": "Department of Higher Education, Ministry of Education",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-05"
+        },
+        {
+            "id": "palna",
+            "title": "Palna Scheme",
+            "department": "Ministry of Women and Child Development",
+            "category": "women and child welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Childcare services through Anganwadi-cum-crèches under Mission Shakti to support children and working mothers.",
+            "benefits": [
+                "Childcare services through Anganwadi-cum-crèches under Mission Shakti to support children and working mothers."
+            ],
+            "eligibility": [
+                "Children and families accessing services at operational crèches under programme guidelines."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.wcd.gov.in/women/mission-shakti",
+            "source_url": "https://www.wcd.gov.in/women/mission-shakti",
+            "source_org": "Ministry of Women and Child Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-06"
+        },
+        {
+            "id": "beti-bachao",
+            "title": "Beti Bachao Beti Padhao (BBBP)",
+            "department": "Ministry of Women and Child Development",
+            "category": "women and child welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Campaign programme to address declining child sex ratio and promote education and empowerment of girls.",
+            "benefits": [
+                "Campaign programme to address declining child sex ratio and promote education and empowerment of girls."
+            ],
+            "eligibility": [
+                "Communities and girls reached through programme activities."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.wcd.gov.in/women/beti-bachao-beti-padhao",
+            "source_url": "https://www.wcd.gov.in/women/beti-bachao-beti-padhao",
+            "source_org": "Ministry of Women and Child Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-07"
+        },
+        {
+            "id": "mission-vatsalya",
+            "title": "Mission Vatsalya",
+            "department": "Ministry of Women and Child Development",
+            "category": "child welfare",
+            "scope": "central",
+            "state": null,
+            "description": "Child protection and welfare programme supporting services for children in need of care and protection and children in conflict with law.",
+            "benefits": [
+                "Child protection and welfare programme supporting services for children in need of care and protection and children in conflict with law."
+            ],
+            "eligibility": [
+                "Children and child-care institutions covered under the Juvenile Justice framework and scheme guidelines."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://www.wcd.gov.in/children/mission-vatsalya",
+            "source_url": "https://www.wcd.gov.in/children/mission-vatsalya",
+            "source_org": "Ministry of Women and Child Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-08"
+        },
+        {
+            "id": "nsap",
+            "title": "National Social Assistance Programme (NSAP)",
+            "department": "Ministry of Rural Development",
+            "category": "social security",
+            "scope": "central",
+            "state": null,
+            "description": "Social assistance programme providing pensions and family support benefits to eligible poor households.",
+            "benefits": [
+                "Social assistance programme providing pensions and family support benefits to eligible poor households."
+            ],
+            "eligibility": [
+                "Eligible persons and households meeting the criteria of the relevant NSAP component."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://nsap.nic.in/",
+            "source_url": "https://nsap.nic.in/",
+            "source_org": "Ministry of Rural Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-09"
+        },
+        {
+            "id": "ddu-gky",
+            "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+            "department": "Ministry of Rural Development",
+            "category": "skill development and employment",
+            "scope": "central",
+            "state": null,
+            "description": "Rural placement-linked skill training programme for poor rural youth.",
+            "benefits": [
+                "Rural placement-linked skill training programme for poor rural youth."
+            ],
+            "eligibility": [
+                "Eligible rural poor youth meeting programme age and other criteria."
+            ],
+            "required_documents": [],
+            "application_steps": [],
+            "official_url": "https://ddugky.gov.in/",
+            "source_url": "https://ddugky.gov.in/",
+            "source_org": "Ministry of Rural Development",
+            "source_language": "en",
+            "verification_status": "verified",
+            "last_verified_at": "2026-04-10"
+        }
+    ]
+}
